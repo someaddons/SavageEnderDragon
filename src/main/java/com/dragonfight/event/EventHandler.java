@@ -15,7 +15,7 @@ public class EventHandler
 {
     public static void onWorldTick(final ServerLevel level)
     {
-        if (!level.isClientSide && level.dimension() == Level.END)
+        if (!level.isClientSide() && level.dimension() == Level.END)
         {
             DragonFightManagerCustom.onWorldTick(level);
         }
