@@ -28,7 +28,7 @@ public class EventHandler
          */
         if (serverLevel.dimension() == Level.END && DragonFightManagerCustom.isFightRunning && DragonfightMod.config.getCommonConfig().disableDragonAreaSpawns)
         {
-            if (BlockPos.ZERO.distToCenterSqr(blockPos.getX(), 64.0d, blockPos.getZ()) < 300 * 300)
+            if (BlockPos.ZERO.distToCenterSqr(blockPos.getX(), 64.0d, blockPos.getZ()) < 200 * 200)
             {
                 ci.cancel();
             }
