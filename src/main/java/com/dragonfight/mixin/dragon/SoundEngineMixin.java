@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.At;
 public abstract class SoundEngineMixin
 {
     @ModifyExpressionValue(
-        method = "play",
+        method = "playWithoutEvent",
         at = @At(
             value = "INVOKE",
             target = "Lnet/minecraft/client/sounds/SoundEngine;calculateVolume(FLnet/minecraft/sounds/SoundSource;)F"
